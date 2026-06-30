@@ -1,0 +1,10 @@
+# Ignore everything by default
+/*
+
+# Except these directories
+!cek data/
+!insert data/
+
+# Also keep .gitignore and .git
+!.gitignore
+!.git/
